@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tienda de Baterías</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+<header>
+<nav class="navbar">
+<h1>Drum Shop</h1>
+
+<ul>
+<li><a href="#">Inicio</a></li>
+<li><a href="#productos">Baterías</a></li>
+<li><a href="#agregar">Agregar Producto</a></li>
+</ul>
+</nav>
+</header>
+
+
+<section class="hero">
+<h2>Baterías Acústicas Profesionales</h2>
+<p>Encuentra tu sonido perfecto</p>
+</section>
+
+
+<section id="productos">
+
+<h2 class="titulo">Nuestros Productos</h2>
+
+<div id="contenedor-productos" class="productos"></div>
+
+</section>
+
+
+<section id="agregar">
+
+<h2 class="titulo">Agregar Nueva Batería</h2>
+
+<form id="formulario">
+
+<input type="text" id="nombre" placeholder="Nombre de la batería" required>
+
+<input type="text" id="precio" placeholder="Precio" required>
+
+<input type="text" id="imagen" placeholder="URL de imagen">
+
+<button type="submit">Agregar Producto</button>
+
+</form>
+
+</section>
+
+
+<script src="app.js"></script>
+
+</body>
+</html>
